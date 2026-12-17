@@ -1,0 +1,10 @@
+ultralytics>=8.3.0
+streamlit>=1.40
+pandas
+numpy
+opencv-python-headless
+lap
+plotly
+openpyxl
+pillow
+imageio-ffmpeg
