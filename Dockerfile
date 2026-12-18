@@ -20,5 +20,5 @@ COPY --chown=user . .
 # model build time-e download, jate first run fast hoy
 RUN python -c "from ultralytics import YOLO; YOLO('yolo11m-pose.pt')" || true
 
-EXPOSE 7860
+EXPOSE 8501
 CMD ["streamlit", "run", "app.py"]

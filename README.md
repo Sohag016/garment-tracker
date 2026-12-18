@@ -2,7 +2,7 @@
 title: Garment Worker Tracking
 emoji: 🧵
 sdk: docker
-app_port: 7860
+app_port: 8501
 ---
 
 # Garment Worker Tracking
@@ -19,7 +19,7 @@ streamlit run app.py
 ## Docker
 ```bash
 docker build -t garment-tracker .
-docker run -p 7860:7860 garment-tracker
+docker run -p 8501:8501 garment-tracker
 # http://localhost:7860
 ```
 
